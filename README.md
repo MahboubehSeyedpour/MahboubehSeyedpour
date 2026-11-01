@@ -1,5 +1,4 @@
-<h1 align="center">Hi <img
-src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32" /></h1
+<h1 align="center">About me 👩‍💻 </h1>
 
 
 I'm a software engineer with **6+ years of experience** building reliable software across mobile and backend. I started my career as an **Android developer** and have since expanded into **backend engineering**, where I focus on designing scalable, maintainable, and secure microservices.
