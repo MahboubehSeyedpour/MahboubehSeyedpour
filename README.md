@@ -2,20 +2,21 @@
 src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32" /></h1
 
 
-- 🔧 Software Engineer with 6+ years of experience
+I'm a software engineer with **6+ years of experience** building reliable software across mobile and backend. I started my career as an **Android developer** and have since expanded into **backend engineering**, where I focus on designing scalable, maintainable, and secure microservices.
 
-- ⚙️ Formerly an Android developer, now also a backend engineer
+<br>
 
-- 🧠 Passionate about building scalable, maintainable, and secure microservices
+- 🔧 **Backend:** Designing and building backend services, with hands-on experience in Go, PostgreSQL, Redis, and RabbitMQ.
+- 📱 **Mobile:** Developing Android applications, working with Kotlin and Java.
+- 🔐 **Engineering values:** Scalability, maintainability, security, and clean code.
+- 📦 **Open source:** Contributor and advocate for open-source and collaborative development.
+- 🤝 **Collaboration:** Working with cross-functional teams to align technical solutions with business goals.
+- 📚 **Learning & sharing:** Writing documentation and articles to share what I learn.
 
-- 📦 Contributor and advocate for open-source software and collaborative development
+<br>
 
-- 🤝 Strong collaborator with cross-functional teams, bridging technical and business goals
-
-- 📚 Committed to continuous learning and knowledge sharing through documentation and clean code
-
-- 💡 Open to ideas, feedback, and collaboration—let’s build something impactful together!
-
+> 💡 Open to ideas, feedback, and collaboration — let's build something impactful together!
+> 
 <br>
 
 <a href="mailto:mahboobeh.seyedpour@gmail.com">
@@ -98,13 +99,12 @@ src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32
 
 
 <br>
-
+<p align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=MahboubehSeyedpour&theme=dark" alt="GitHub streak" /> </p>
 
   <br>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=MahboubehSeyedpour&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/> 
-  <!-- [![](https://github-readme-stats.vercel.app/api?username=MahboubehSeyedpour&show_icons=true&include_all_commits=true&theme=tokyonight&count_private=true&line_height=40&cache_seconds=10800)](https://github.com/MahboubehSeyedpour/MahboubehSeyedpour)</br> -->
-![](https://github-readme-streak-stats.herokuapp.com/?user=MahboubehSeyedpour&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=MahboubehSeyedpour&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+<p align="center">
+  <i>Thanks for stopping by! ⭐ Feel free to explore my repositories or reach out.</i>
+</p>
  
