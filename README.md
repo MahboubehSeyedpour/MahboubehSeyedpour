@@ -3,47 +3,20 @@
 
 I'm a software engineer with **6+ years of experience** building reliable software across mobile and backend. I started my career as an **Android developer** and have since expanded into **backend engineering**, where I focus on designing scalable, maintainable, and secure microservices.
 
-<br>
-
 - 🔧 **Backend:** Designing and building backend services, with hands-on experience in Go, PostgreSQL, Redis, and RabbitMQ.
 - 📱 **Mobile:** Developing Android applications, working with Kotlin and Java.
 - 🔐 **Engineering values:** Scalability, maintainability, security, and clean code.
 - 📦 **Open source:** Contributor and advocate for open-source and collaborative development.
 - 🤝 **Collaboration:** Working with cross-functional teams to align technical solutions with business goals.
 - 📚 **Learning & sharing:** Writing documentation and articles to share what I learn.
-
-<br>
-
+  
 > 💡 Open to ideas, feedback, and collaboration — let's build something impactful together!
-> 
-<br>
-
-<a href="mailto:mahboobeh.seyedpour@gmail.com">
-  <img src="https://github.com/blackcater/blackcater/raw/main/images/social-gmail.svg" height="40" />
-</a>
-
-<a href="https://www.linkedin.com/in/mahboubehseyedpour/" target="_blank">
-  <img
-    src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff"
-    alt="LinkedIn"
-    style="height: 35px; vertical-align: middle;"
-  />
-</a>
-
-
-<a href="https://medium.com/@mahboubeh.seyedpour" target="_blank">
-  <img
-    src="https://img.shields.io/badge/Medium-%23000000.svg?logo=medium&logoColor=fff"
-    alt="Medium"
-    style="height: 35px; vertical-align: middle; "
-  />
-</a>
 
 <br>
 
-<h2 align="left">Favorite Languages and Tools</h2>
-
-<table>
+<!-- ---------------------------- Favorite Languages and Tools -------------------------------- -->
+<h2 align="center">Favorite Languages and Tools</h2>
+<table align="center">
   <tr>
     <td align="center" width="96">
       <a href="go">
@@ -96,12 +69,38 @@ I'm a software engineer with **6+ years of experience** building reliable softwa
   </tr>
 </table>
 
-
 <br>
+
+<!-- ---------------------------- Github streak stat-------------------------------- -->
+<h2 align="center">Github stats</h2>
 <p align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=MahboubehSeyedpour&theme=dark" alt="GitHub streak" /> </p>
 
-  <br>
+<br>
 
+<!-- ---------------------------- Contact -------------------------------- -->
+<div align="center">
+<h2>Contact</h2>
+<a href="mailto:mahboobeh.seyedpour@gmail.com">
+  <img src="https://github.com/blackcater/blackcater/raw/main/images/social-gmail.svg" height="40" />
+</a>
+<a href="https://www.linkedin.com/in/mahboubehseyedpour/" target="_blank">
+  <img
+    src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff"
+    alt="LinkedIn"
+    style="height: 35px; vertical-align: middle;"
+  />
+</a>
+<a href="https://medium.com/@mahboubeh.seyedpour" target="_blank">
+  <img
+    src="https://img.shields.io/badge/Medium-%23000000.svg?logo=medium&logoColor=fff"
+    alt="Medium"
+    style="height: 35px; vertical-align: middle; "
+  />
+</a>
+</div>
+
+<br>
+<br>
 
 <p align="center">
   <i>Thanks for stopping by! ⭐ Feel free to explore my repositories or reach out.</i>
