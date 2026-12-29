@@ -71,6 +71,13 @@ I'm a software engineer with **6+ years of experience** building reliable softwa
 
 <br>
 
+<h2 align="center">Top languages</h2>
+
+<p align="center">
+  <img src="https://gh-stats.com/api/MahboubehSeyedpour?widgets=languages" alt="Top languages" />
+</p>
+<br>
+
 <!-- ---------------------------- Github streak stat-------------------------------- -->
 <h2 align="center">Github stats</h2>
 <p align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=MahboubehSeyedpour&theme=dark" alt="GitHub streak" /> </p>
